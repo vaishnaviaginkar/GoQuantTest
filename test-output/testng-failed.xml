@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="9" parallel="tests" name="Failed suite [BuggyCarsSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="9" parallel="tests" name="ProfileNavigation(failed)">
+    <classes>
+      <class name="test.ProfileUpdateTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testUpdateProfile"/>
+        </methods>
+      </class> <!-- test.ProfileUpdateTest -->
+    </classes>
+  </test> <!-- ProfileNavigation(failed) -->
+  <test thread-count="9" parallel="tests" name="OverallAndMakeModel(failed)">
+    <classes>
+      <class name="test.VoteAndCommentTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testVoteAndAddComment"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.VoteAndCommentTest -->
+      <class name="test.MakeListTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testSelectMakeAndVerifyModels"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.MakeListTest -->
+    </classes>
+  </test> <!-- OverallAndMakeModel(failed) -->
+  <test thread-count="9" parallel="tests" name="test(failed)">
+    <classes>
+      <class name="test.LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testLoginWithInvalidCredentials"/>
+          <include name="testLoginWithValidCredentials"/>
+        </methods>
+      </class> <!-- test.LoginTest -->
+      <class name="test.LogoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testLogout"/>
+        </methods>
+      </class> <!-- test.LogoutTest -->
+    </classes>
+  </test> <!-- test(failed) -->
+</suite> <!-- Failed suite [BuggyCarsSuite] -->

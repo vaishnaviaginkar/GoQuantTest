@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="3" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-07T20:37:40 IST" name="BuggyCarsSuite" finished-at="2025-12-07T20:38:42 IST" duration-ms="61377">
+    <groups>
+    </groups>
+    <test started-at="2025-12-07T20:37:40 IST" name="ProfileNavigation" finished-at="2025-12-07T20:38:10 IST" duration-ms="29509">
+      <class name="test.NavigationLinksTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.NavigationLinksTest@79d8407f]" started-at="2025-12-07T20:38:05 IST" name="setUp" finished-at="2025-12-07T20:38:07 IST" duration-ms="2146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHeaderFooterNavigation()[pri:0, instance:test.NavigationLinksTest@79d8407f]" started-at="2025-12-07T20:38:07 IST" name="testHeaderFooterNavigation" finished-at="2025-12-07T20:38:09 IST" duration-ms="2110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHeaderFooterNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.NavigationLinksTest@79d8407f]" started-at="2025-12-07T20:38:09 IST" name="tearDown" finished-at="2025-12-07T20:38:10 IST" duration-ms="476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.NavigationLinksTest -->
+      <class name="test.ProfileUpdateTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.ProfileUpdateTest@3c3d9b6b]" started-at="2025-12-07T20:37:40 IST" name="setUp" finished-at="2025-12-07T20:37:49 IST" duration-ms="8952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUpdateProfile()[pri:0, instance:test.ProfileUpdateTest@3c3d9b6b]" started-at="2025-12-07T20:37:49 IST" name="testUpdateProfile" finished-at="2025-12-07T20:38:05 IST" duration-ms="15222" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.PageImpl.fill(PageImpl.java:766)
+at com.microsoft.playwright.Page.fill(Page.java:4745)
+at utilsnew.Helpers.login(Helpers.java:10)
+at test.ProfileUpdateTest.testUpdateProfile(ProfileUpdateTest.java:15)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateProfile -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ProfileUpdateTest@3c3d9b6b]" started-at="2025-12-07T20:38:05 IST" name="tearDown" finished-at="2025-12-07T20:38:05 IST" duration-ms="477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ProfileUpdateTest -->
+    </test> <!-- ProfileNavigation -->
+    <test started-at="2025-12-07T20:37:40 IST" name="OverallAndMakeModel" finished-at="2025-12-07T20:38:25 IST" duration-ms="44420">
+      <class name="test.MakeListTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.MakeListTest@6913c1fb]" started-at="2025-12-07T20:37:40 IST" name="setUp" finished-at="2025-12-07T20:37:49 IST" duration-ms="9094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSelectMakeAndVerifyModels()[pri:0, instance:test.MakeListTest@6913c1fb]" started-at="2025-12-07T20:37:49 IST" name="testSelectMakeAndVerifyModels" finished-at="2025-12-07T20:38:03 IST" duration-ms="13828" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("a:has-text('Overall Rating')")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("a:has-text('Overall Rating')")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.clickImpl(FrameImpl.java:244)
+at com.microsoft.playwright.impl.PageImpl.click(PageImpl.java:691)
+at com.microsoft.playwright.Page.click(Page.java:3944)
+at pages.OverallRatingPage.gotoOverall(OverallRatingPage.java:20)
+at test.MakeListTest.testSelectMakeAndVerifyModels(MakeListTest.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("a:has-text('Overall Rating')")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSelectMakeAndVerifyModels -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.MakeListTest@6913c1fb]" started-at="2025-12-07T20:38:03 IST" name="tearDown" finished-at="2025-12-07T20:38:04 IST" duration-ms="581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.MakeListTest -->
+      <class name="test.VoteAndCommentTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.VoteAndCommentTest@bccb269]" started-at="2025-12-07T20:38:08 IST" name="setUp" finished-at="2025-12-07T20:38:11 IST" duration-ms="2183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testVoteAndAddComment()[pri:0, instance:test.VoteAndCommentTest@bccb269]" started-at="2025-12-07T20:38:11 IST" name="testVoteAndAddComment" finished-at="2025-12-07T20:38:24 IST" duration-ms="13474" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.PageImpl.fill(PageImpl.java:766)
+at com.microsoft.playwright.Page.fill(Page.java:4745)
+at utilsnew.Helpers.login(Helpers.java:10)
+at test.VoteAndCommentTest.testVoteAndAddComment(VoteAndCommentTest.java:16)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVoteAndAddComment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.VoteAndCommentTest@bccb269]" started-at="2025-12-07T20:38:24 IST" name="tearDown" finished-at="2025-12-07T20:38:25 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.VoteAndCommentTest -->
+      <class name="test.ModelDetailsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.ModelDetailsTest@66d18979]" started-at="2025-12-07T20:38:04 IST" name="setUp" finished-at="2025-12-07T20:38:06 IST" duration-ms="2161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testModelDetailsLoads()[pri:0, instance:test.ModelDetailsTest@66d18979]" started-at="2025-12-07T20:38:06 IST" name="testModelDetailsLoads" finished-at="2025-12-07T20:38:08 IST" duration-ms="1885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testModelDetailsLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ModelDetailsTest@66d18979]" started-at="2025-12-07T20:38:08 IST" name="tearDown" finished-at="2025-12-07T20:38:08 IST" duration-ms="495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ModelDetailsTest -->
+    </test> <!-- OverallAndMakeModel -->
+    <test started-at="2025-12-07T20:37:40 IST" name="test" finished-at="2025-12-07T20:38:42 IST" duration-ms="61377">
+      <class name="test.RegisterTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.RegisterTest@3754a4bf]" started-at="2025-12-07T20:37:40 IST" name="setUp" finished-at="2025-12-07T20:37:49 IST" duration-ms="9069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidRegistration()[pri:0, instance:test.RegisterTest@3754a4bf]" started-at="2025-12-07T20:37:49 IST" name="testValidRegistration" finished-at="2025-12-07T20:37:53 IST" duration-ms="3389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.RegisterTest@3754a4bf]" started-at="2025-12-07T20:37:53 IST" name="tearDown" finished-at="2025-12-07T20:37:53 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.RegisterTest -->
+      <class name="test.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:37:53 IST" name="setUp" finished-at="2025-12-07T20:37:55 IST" duration-ms="1920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithInvalidCredentials()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:37:55 IST" name="testLoginWithInvalidCredentials" finished-at="2025-12-07T20:38:09 IST" duration-ms="13480" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.PageImpl.fill(PageImpl.java:766)
+at com.microsoft.playwright.Page.fill(Page.java:4745)
+at pages.LoginPage.login(LoginPage.java:19)
+at test.LoginTest.testLoginWithInvalidCredentials(LoginTest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:38:09 IST" name="tearDown" finished-at="2025-12-07T20:38:09 IST" duration-ms="538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:38:09 IST" name="setUp" finished-at="2025-12-07T20:38:11 IST" duration-ms="2091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithValidCredentials()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:38:11 IST" name="testLoginWithValidCredentials" finished-at="2025-12-07T20:38:25 IST" duration-ms="13677" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.PageImpl.fill(PageImpl.java:766)
+at com.microsoft.playwright.Page.fill(Page.java:4745)
+at pages.LoginPage.login(LoginPage.java:19)
+at test.LoginTest.testLoginWithValidCredentials(LoginTest.java:15)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at process.processImmediate (node:internal/timers:472:9)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@6989da5e]" started-at="2025-12-07T20:38:25 IST" name="tearDown" finished-at="2025-12-07T20:38:26 IST" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.LoginTest -->
+      <class name="test.LogoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogoutTest@385c9627]" started-at="2025-12-07T20:38:26 IST" name="setUp" finished-at="2025-12-07T20:38:27 IST" duration-ms="1844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogout()[pri:0, instance:test.LogoutTest@385c9627]" started-at="2025-12-07T20:38:27 IST" name="testLogout" finished-at="2025-12-07T20:38:41 IST" duration-ms="13589" status="FAIL">
+          <exception class="com.microsoft.playwright.TimeoutError">
+            <message>
+              <![CDATA[Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:52)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.PageImpl.fill(PageImpl.java:766)
+at com.microsoft.playwright.Page.fill(Page.java:4745)
+at utilsnew.Helpers.login(Helpers.java:10)
+at test.LogoutTest.testLogout(LogoutTest.java:14)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: com.microsoft.playwright.TimeoutError: Error {
+  message='Timeout 12000ms exceeded.
+  name='TimeoutError
+  stack='TimeoutError: Timeout 12000ms exceeded.
+    at ProgressController.run (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\progress.js:68:28)
+    at FrameDispatcher._runCommand (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:95:31)
+    at DispatcherConnection.dispatch (C:\Users\payal\AppData\Local\Temp\playwright-java-2710408616217671625\package\lib\server\dispatchers\dispatcher.js:329:39)
+}
+Call log:
+-   - waiting for locator("input#username")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:257)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.TimeoutError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LogoutTest@385c9627]" started-at="2025-12-07T20:38:41 IST" name="tearDown" finished-at="2025-12-07T20:38:42 IST" duration-ms="567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.LogoutTest -->
+    </test> <!-- test -->
+  </suite> <!-- BuggyCarsSuite -->
+</testng-results>

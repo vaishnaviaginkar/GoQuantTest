@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BuggyCarsSuite" parallel="tests" thread-count="9">
+  <test name="test">
+    <classes>
+      <class name="test.RegisterTest"/>
+      <class name="test.LoginTest"/>
+      <class name="test.LogoutTest"/>
+    </classes>
+  </test>
+
+  <test name="OverallAndMakeModel">
+    <classes>
+      <class name="test.OverallRatingTest"/>
+      <class name="test.MakeListTest"/>
+      <class name="test.ModelDetailsTest"/>
+      <class name="test.VoteAndCommentTest"/>
+    </classes>
+  </test>
+
+  <test name="ProfileNavigation">
+    <classes>
+      <class name="test.ProfileUpdateTest"/>
+      <class name="test.NavigationLinksTest"/>
+    </classes>
+  </test>
+</suite>
